@@ -1,8 +1,9 @@
+import TinderCard from "../components/TinderCard";
 
 const Dashboard = () => {
   return (
-    <div>Dashboard</div>
-  )
-}
+   <TinderCard />
+  );
+};
 
-export default Dashboard
+export default Dashboard;

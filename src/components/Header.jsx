@@ -1,3 +1,5 @@
+import { Link } from "react-router";
+
 const Header = () => {
   return (
     <div className="navbar bg-base-300 shadow-sm">
@@ -20,7 +22,7 @@ const Header = () => {
           </div>
           <ul
             tabIndex={-1}
-            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
+            className="menu menu-sm dropdown-content bg-base-300 rounded-box z-1 mt-2 w-52 p-2 shadow"
           >
             <li>
               <a className="justify-between">
@@ -29,10 +31,14 @@ const Header = () => {
               </a>
             </li>
             <li>
-              <a>Settings</a>
+              <Link to={"/requests"}>
+                <span>Requests</span>
+              </Link>
             </li>
             <li>
-              <a>Logout</a>
+              <Link to={"/"}>
+                <span>Logout</span>
+              </Link>
             </li>
           </ul>
         </div>

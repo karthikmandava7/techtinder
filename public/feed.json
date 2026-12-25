@@ -1,0 +1,50 @@
+[
+  {
+    "_id": "65f1a2b3c4d5e6f7a8b9c001",
+    "name": "Aarav Sharma",
+    "age": 26,
+    "gender": "Male",
+    "imageUrl": "https://randomuser.me/api/portraits/men/2.jpg",
+    "about": "Full-stack MERN developer who loves building scalable APIs, debugging at 2 AM, and exploring new coffee shops."
+  },
+  {
+    "_id": "65f1a2b3c4d5e6f7a8b9c002",
+    "name": "Ananya Iyer",
+    "age": 24,
+    "gender": "Female",
+    "imageUrl": "https://randomuser.me/api/portraits/women/8.jpg",
+    "about": "Frontend engineer obsessed with React, Tailwind CSS, and smooth micro-interactions. Looking for hackathon teammates!"
+  },
+  {
+    "_id": "65f1a2b3c4d5e6f7a8b9c003",
+    "name": "Rohan Verma",
+    "age": 28,
+    "gender": "Male",
+    "imageUrl": "https://randomuser.me",
+    "about": "Backend & DevOps enthusiast. Docker, Kubernetes, and Node.js are my daily drivers. Always up for open-source collabs."
+  },
+  {
+    "_id": "65f1a2b3c4d5e6f7a8b9c004",
+    "name": "Meera Nair",
+    "age": 25,
+    "gender": "Female",
+    "imageUrl": "https://randomuser.me/api/portraits/women/74.jpg",
+    "about": "Mobile app developer working with React Native and TypeScript. Big fan of clean UI and weekend treks."
+  },
+  {
+    "_id": "65f1a2b3c4d5e6f7a8b9c005",
+    "name": "Vikramaditya Rao",
+    "age": 29,
+    "gender": "Male",
+    "imageUrl": "https://randomuser.me",
+    "about": "System design nerd and Python/Go developer. Currently experimenting with AI agents and distributed systems."
+  },
+  {
+    "_id": "65f1a2b3c4d5e6f7a8b9c006",
+    "name": "Sneha Kulkarni",
+    "age": 23,
+    "gender": "Female",
+    "imageUrl": "https://randomuser.me/api/portraits/women/75.jpg",
+    "about": "UI/UX designer turned frontend dev. Passionate about accessibility, Next.js, and turning Figma designs into reality."
+  }
+]
