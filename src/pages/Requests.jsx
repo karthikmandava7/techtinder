@@ -28,7 +28,6 @@ const Requests = () => {
     </div>
   );
 
-  //   return (<div>{data.length ? <TinderCard cardItem={data && data[0]}/> : null}</div>);
 };
 
 export default Requests;

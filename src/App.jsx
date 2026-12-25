@@ -3,6 +3,7 @@ import Login from "./pages/Login";
 import Dashboard from "./pages/Dashboard";
 import Layout from "./components/Layout";
 import Requests from "./pages/Requests";
+import Connections from "./pages/Connections";
 
 const App = () => {
   return (
@@ -13,6 +14,7 @@ const App = () => {
           <Route path="/login" element={<Login />} />
           <Route path="/home" element={<Dashboard />} />
           <Route path="/requests" element={<Requests />} />
+          <Route path="/connections" element={<Connections />} />
         </Route>
       </Routes>
     </BrowserRouter>

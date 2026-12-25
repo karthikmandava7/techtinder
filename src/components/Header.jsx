@@ -36,6 +36,11 @@ const Header = () => {
               </Link>
             </li>
             <li>
+              <Link to={"/connections"}>
+                <span>Connections</span>
+              </Link>
+            </li>
+            <li>
               <Link to={"/"}>
                 <span>Logout</span>
               </Link>

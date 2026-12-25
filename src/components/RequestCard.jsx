@@ -16,12 +16,16 @@ const RequestCard = (props) => {
             <p>{about}</p>
           </div>
 
-          <div className="flex flex-col justify-between w-[30%]">
-            <button className="btn btn-outline btn-primary mt-2">Ignore</button>
-            <button className="btn btn-outline btn-secondary mt-2">
-              Accept
-            </button>
-          </div>
+          {props?.hideButtons ? null : (
+            <div className="flex flex-col justify-center w-[30%]">
+              <button className="btn btn-outline btn-primary mt-2">
+                Ignore
+              </button>
+              <button className="btn btn-outline btn-secondary mt-2">
+                Accept
+              </button>
+            </div>
+          )}
         </div>
       </div>
     </div>
